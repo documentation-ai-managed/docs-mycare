@@ -1,0 +1,122 @@
+---
+title: Changelog
+description: Stay updated with the latest releases and improvements in MyCare, including new features and bug fixes.
+---
+
+## Recent Releases
+
+MyCare releases updates regularly to enhance vital tracking, data sharing, and community features. Check this page for details on new capabilities like advanced self-monitoring and secure sharing with care teams. You receive notifications in-app for major versions.
+
+<Update label="2024-10-15" description="v1.3.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added blood pressure and heart rate vital tracking with customizable reminders
+- Introduced secure data sharing with multiple hospitals via patient-controlled permissions
+- Community support tab now includes emergency bill assistance requests
+
+## Improvements
+
+- Faster dashboard load times by `>30%`
+- Enhanced privacy controls for shared medical data
+
+</Update>
+
+<Update label="2024-09-25" description="v1.2.0" tags={["bugfix", "feature"]}>
+
+## New Features
+
+- Special care programs integration for chronic condition management
+- Real-time vital syncing across devices
+
+## Bug Fixes
+
+- Fixed data export issues when sharing with care teams
+- Resolved login glitches on iOS devices
+- Corrected community forum notification delays
+
+</Update>
+
+<Update label="2024-08-10" description="v1.1.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Patient-controlled medical record aggregation from various hospitals
+- Self-monitoring dashboard with trend charts
+
+## Breaking Changes
+
+- Updated API endpoints for vital data; migrate to new `/vitals/sync` path
+
+## Bug Fixes
+
+- Improved error handling for network interruptions during data sync
+
+</Update>
+
+## Quick Navigation
+
+<Columns cols={3}>
+  <Card title="Quickstart" icon="rocket" href="/quickstart">
+    Get started tracking your vitals in minutes.
+  </Card>
+  <Card title="Vital Tracking" icon="activity" href="/vitals">
+    Learn to monitor health metrics securely.
+  </Card>
+  <Card title="Data Sharing" icon="share-2" href="/sharing">
+    Share records with your care team safely.
+  </Card>
+</Columns>
+
+## Known Issues
+
+<Callout kind="alert">
+
+- Rare sync delays on Android 12 devices during high network traffic; workaround: restart app
+- Community bill requests pending review may show `>24h` processing time
+
+</Callout>
+
+## How to Update MyCare
+
+Follow these steps to ensure you run the latest version.
+
+<Steps>
+  <Step title="Check for Updates" icon="refresh-cw">
+
+    Open MyCare app settings.
+
+  </Step>
+  <Step title="Enable Auto-Updates" icon="toggle-right">
+
+````bash
+# In app store (iOS)
+App Store > Profile > Auto-Updates > On
+
+# Android equivalent
+Google Play > Manage apps > Auto-update apps > Over any network
+````
+
+  </Step>
+  <Step title="Restart App" icon="zap">
+
+    Force close and reopen MyCare to apply changes.
+
+  </Step>
+</Steps>
+
+## Upcoming Changes
+
+<Expandable title="Roadmap Preview" default-open="false">
+
+- v1.4.0 (Q4 2024): AI-driven vital insights and telehealth integration
+- Emergency bill crowdfunding with verified providers
+- Multi-language support for community forums
+
+</Expandable>
+
+<Callout kind="tip">
+
+Subscribe to notifications in app settings to stay informed on releases.
+
+</Callout>

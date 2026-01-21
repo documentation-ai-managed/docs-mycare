@@ -1,0 +1,112 @@
+---
+title: Core Features of MyCare
+description: Explore the essential features of MyCare that help you monitor health, access programs, and connect with support networks.
+---
+
+## Overview
+
+MyCare empowers you to take control of your health journey. Track vital signs, enroll in tailored care programs, access community aid, and self-monitor effectively between visits. These features create a seamless bridge between daily self-care and professional medical support.
+
+<Columns cols={3}>
+  <Card title="Vital Tracking" icon="activity" href="#vital-tracking">
+    Log heart rate, blood pressure, and more with easy inputs.
+  </Card>
+  <Card title="Care Programs" icon="award" href="#care-programs">
+    Join specialized programs for chronic conditions.
+  </Card>
+  <Card title="Community Support" icon="users" href="#community-support">
+    Get financial aid for emergencies through peer networks.
+  </Card>
+</Columns>
+
+## Vital Tracking
+
+Track daily vitals like heart rate and blood pressure directly in the app. Enter data manually or sync from compatible devices for accurate records.
+
+<Callout kind="tip">
+  Consistent tracking helps detect patterns early. Aim for daily logs.
+</Callout>
+
+<Steps>
+  <Step title="Connect Device" icon="bluetooth">
+    Pair your wearable via Bluetooth settings.
+
+````bash
+# Example device sync command (for supported APIs)
+curl -X POST https://api.example.com/devices/sync \
+  -H "Authorization: Bearer YOUR_TOKEN" \
+  -d '{"deviceId": "wearable-123"}'
+````
+
+  </Step>
+  <Step title="Log Vitals" icon="pulse">
+    Open the dashboard and input values.
+
+    Heart rate: `72 bpm`  
+    Blood pressure: `120/80 mmHg`
+  </Step>
+  <Step title="Review Trends" icon="trending-up">
+    View charts to spot improvements.
+  </Step>
+</Steps>
+
+## Care Programs Enrollment
+
+Enroll in special programs for conditions like diabetes or hypertension. These provide personalized plans, reminders, and provider check-ins.
+
+<Tabs>
+  <Tab title="Diabetes Program" icon="shield">
+    Focuses on glucose monitoring and diet tracking.
+
+    <CodeGroup tabs="JavaScript,Python">
+````javascript
+// Enroll via SDK
+import { MyCareSDK } from '@mycare/sdk';
+
+const sdk = new MyCareSDK('YOUR_API_KEY');
+await sdk.enrollProgram('diabetes-program');
+````
+````python
+# Enroll via Python client
+from mycarsdk import MyCareSDK
+
+sdk = MyCareSDK(api_key='YOUR_API_KEY')
+sdk.enroll_program('diabetes-program')
+````
+    </CodeGroup>
+  </Tab>
+  <Tab title="Hypertension Program" icon="activity">
+    Includes BP logging and medication reminders.
+  </Tab>
+</Tabs>
+
+## Community Support
+
+Access emergency financial aid through community funds. Apply for bill assistance when unexpected costs arise.
+
+<Expandable title="How Aid Works" default-open="true">
+  1. Submit proof of need.
+  2. Community reviews application.
+  3. Funds disbursed directly to providers.
+
+  <ParamField path="emergency_bill" param-type="object" required="true">
+    Details: `{ "amount": 500, "description": "Hospital visit" }`
+  </ParamField>
+</Expandable>
+
+## Self-Monitoring Tools
+
+Use tools to manage health between visits. Share secure reports with your care team anytime.
+
+```mermaid
+graph TD
+    A[Log Vitals] --> B[Generate Report]
+    B --> C[Share with Doctor]
+    C --> D[Receive Feedback]
+```
+
+<Callout kind="info">
+  All data is encrypted and patient-controlled. Revoke access as needed.
+</Callout>
+
+These features ensure you stay proactive. For setup, visit the [quickstart](/quickstart).

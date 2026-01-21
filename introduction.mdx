@@ -1,0 +1,88 @@
+---
+title: Introduction to MyCare
+description: Discover MyCare, a comprehensive health management app that empowers users to track vitals, access care programs, and securely share medical data with care teams.
+---
+
+## Overview
+
+MyCare bridges the gap between self-care and clinical care. You track your vitals, join special care programs, and access community support for emergency bills—all in one patient-controlled platform. Manage your medical information across hospitals, self-monitor between visits, and share data securely with your care team.
+
+## Key Features
+
+MyCare offers powerful tools to put your health in your hands. Explore these core capabilities:
+
+<Columns cols={3}>
+  <Card title="Vital Tracking" icon="activity" href="#vital-tracking">
+    Log blood pressure, heart rate, and glucose levels daily. View trends and set alerts for abnormal readings.
+  </Card>
+  <Card title="Care Programs" icon="award" href="#care-programs">
+    Enroll in personalized programs for chronic conditions. Get guided exercises and medication reminders.
+  </Card>
+  <Card title="Community Support" icon="users" href="#community">
+    Connect with peers facing similar challenges. Request help for emergency medical bills through verified community funds.
+  </Card>
+  <Card title="Secure Sharing" icon="shield" href="#sharing" horizontal>
+    Share records with doctors across hospitals. Control permissions and revoke access anytime.
+  </Card>
+</Columns>
+
+## Benefits for Patients
+
+You gain a unified view of your health data from multiple providers, reducing errors and improving outcomes. Self-monitoring empowers proactive care, while secure sharing streamlines appointments. Community features provide emotional and financial support during tough times.
+
+<Callout kind="tip">
+  Start by downloading the MyCare app from your app store to experience these benefits immediately.
+</Callout>
+
+## Quick Start
+
+Get up and running in minutes:
+
+<Steps>
+  <Step title="Download and Install" icon="download">
+    Get the MyCare app from the App Store or Google Play.
+  </Step>
+  <Step title="Create Account" icon="user-plus">
+    Sign up with your email or phone. Verify via SMS code.
+  </Step>
+  <Step title="Track Your First Vital" icon="pulse">
+    Open the app, select "Vitals", and log your heart rate or blood pressure.
+  </Step>
+  <Step title="Connect with Care Team" icon="share-2">
+    Invite your doctor via email to view your data securely.
+  </Step>
+</Steps>
+
+For developers integrating MyCare into custom apps, use this SDK example:
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  import { MyCareSDK } from '@mycare/sdk';
+
+  const sdk = new MyCareSDK({ apiKey: 'YOUR_API_KEY' });
+  const vitals = await sdk.vitals.fetch({ userId: 'user-123' });
+  console.log(vitals);
+  ```
+  ```python
+  from mycarsdk import MyCareSDK
+
+  sdk = MyCareSDK(api_key="YOUR_API_KEY")
+  vitals = sdk.vitals.fetch(user_id="user-123")
+  print(vitals)
+  ```
+</CodeGroup>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Quickstart Guide" icon="book-open" href="/quickstart">
+    Dive into detailed setup and first measurements.
+  </Card>
+  <Card title="Authentication" icon="lock" href="/authentication">
+    Learn secure login and data sharing.
+  </Card>
+</Columns>
+
+<Expandable title="Need Help?" default-open="true">
+  Visit our [Help Center](/help-center) or contact support at support@mycare.com for assistance.
+</Expandable>

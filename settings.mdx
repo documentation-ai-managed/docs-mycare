@@ -1,0 +1,135 @@
+---
+title: App Settings and Preferences
+description: Customize your MyCare experience by configuring app settings, notifications, and privacy options to suit your health management needs.
+---
+
+## Overview
+
+MyCare provides comprehensive settings to personalize your health management. Adjust notifications for timely reminders, secure your data with privacy controls, integrate wearables for automatic vital tracking, and manage account details effortlessly. Access these from the app menu by tapping your profile icon in the top-right corner.
+
+<Columns cols={2}>
+  <Card title="Notifications" icon="bell" href="#notifications">
+    Set reminders for medication, vitals, and appointments.
+  </Card>
+  <Card title="Privacy" icon="shield" href="#privacy">
+    Control data sharing and access permissions.
+  </Card>
+  <Card title="Integrations" icon="activity" href="#integrations">
+    Connect wearables like Apple Watch or Fitbit.
+  </Card>
+  <Card title="Account" icon="user" href="#account">
+    Update details and export your health data.
+  </Card>
+</Columns>
+
+## Notification Preferences
+
+Tailor notifications to stay on top of your health without overload. MyCare sends reminders for vitals logging, medication, and care program check-ins.
+
+<Steps>
+  <Step title="Open Settings" icon="settings">
+    Navigate to **Profile** > **Settings** > **Notifications**.
+  </Step>
+  <Step title="Customize Types">
+    Toggle categories:
+    
+    | Category       | Description                  |
+    |----------------|------------------------------|
+    | Vitals Reminders | Daily blood pressure/heart rate logs |
+    | Medication     | Pill schedules and refills   |
+    | Appointments   | Upcoming visits and programs |
+  </Step>
+  <Step title="Set Schedule">
+    Choose quiet hours (e.g., 10 PM - 7 AM) and delivery method (push, email).
+  </Step>
+</Steps>
+
+<Tabs>
+  <Tab title="iOS" icon="apple">
+    Go to device **Settings** > **Notifications** > **MyCare** and enable alerts.
+  </Tab>
+  <Tab title="Android" icon="android">
+    Open **Settings** > **Apps** > **MyCare** > **Notifications** and adjust channels.
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  Enable `Do Not Disturb` integration to silence non-critical alerts during focus time.
+</Callout>
+
+## Privacy and Data Security Settings
+
+Protect your health data with granular controls. Decide what shares with hospitals, care teams, or community programs.
+
+<Expandable title="Advanced Privacy Options" default-open="false">
+
+Set data retention (e.g., 30 days for vitals) and audit logs.
+
+```json
+{
+  "dataRetention": "30d",
+  "shareVitals": ["hospital", "care-team"],
+  "emergencyAccess": true
+}
+```
+
+Review shared data anytime via **Privacy Audit** log.
+
+</Expandable>
+
+<Callout kind="alert">
+  Always use biometric lock (`Face ID` or fingerprint) for sensitive views.
+</Callout>
+
+## Wearable Integrations
+
+Sync vitals automatically from devices like Apple Health, Google Fit, or Fitbit.
+
+<Steps>
+  <Step title="Enable Integration" icon="link">
+    Go to **Settings** > **Integrations** > Select device.
+  </Step>
+  <Step title="Grant Permissions">
+    Authorize read access for heart rate, steps, and sleep data.
+  </Step>
+  <Step title="Verify Sync">
+    Check **Vitals History** for imported data within minutes.
+  </Step>
+</Steps>
+
+<CodeGroup tabs="Apple Health,Google Fit">
+  ```json
+  {
+    "source": "apple-health",
+    "metrics": ["heartRate", "bloodPressure", "steps"],
+    "syncInterval": "hourly"
+  }
+  ```
+  ```json
+  {
+    "source": "google-fit",
+    "metrics": ["heartRate", "steps", "sleep"],
+    "syncInterval": "daily"
+  }
+  ```
+</CodeGroup>
+
+## Account Details and Export
+
+Keep your profile current and export data for records.
+
+<Steps>
+  <Step title="Update Profile" icon="edit">
+    Edit name, emergency contacts, and insurance details.
+  </Step>
+  <Step title="Export Data">
+    Select format (PDF, JSON) and email or download.
+  </Step>
+  <Step title="Backup" icon="database">
+    Enable auto-backup to `https://dashboard.example.com`.
+  </Step>
+</Steps>
+
+<Callout kind="success">
+  Exported data complies with HIPAA standards. Share securely via encrypted links.
+</Callout>
